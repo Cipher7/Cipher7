@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=13D3CB&size=22&vCenter=true&multiline=true&width=397&height=49&lines=Hey+there+%F0%9F%91%8B!+I'm+Cipher007)](https://git.io/typing-svg)
 
-I'm a 21 y/o Cybersecurity Researcher and a CTF player
+I'm a 22 y/o Cybersecurity Researcher and a CTF player
 
 ## I'm a CyberSecurity Researcher, Red Teamer, and a Student
 
@@ -20,6 +20,7 @@ I'm a 21 y/o Cybersecurity Researcher and a CTF player
 
 ## Certifications 
 
+* Offsec Exploit Developer (OSED)
 * Offensive Security Certified Professional (OSCP)
 * Certified Red Team Lead (CRTL)
 * Certified Red Team Operator (CRTO)
